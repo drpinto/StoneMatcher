@@ -1,0 +1,109 @@
+[project]
+project=StoneMatcher.csproj
+language=C#
+lastDtbSucceeded
+
+[sliceDimensions]
+TargetFramework=net48
+
+[properties]
+AssemblyName=StoneMatcher
+BaseIntermediateOutputPath=obj/
+BaseOutputPath=bin/
+DebugSymbols=true
+EnableHotReloadInRuntimeConfigDevFile=true
+HotReloadBrowserToolsEnabled=false
+IntermediateOutputPath=obj/Debug/net48/
+MaxSupportedLangVersion=7.3
+Optimize=false
+OutputType=Library
+ProjectAssetsFile=<PATH>obj/project.assets.json
+RootNamespace=StoneMatcher
+TargetFramework=net48
+TargetFrameworkIdentifier=.NETFramework
+TargetFrameworkVersion=v4.8
+TargetPath=<PATH>bin/Debug/net48/StoneMatcher.rhp
+TemporaryDependencyNodeTargetIdentifier=net48
+
+[commandLineArguments]
+/noconfig
+/unsafe-
+/checked-
+/nowarn:NU1701,1701,1702
+/fullpaths
+/nostdlib+
+/errorreport:prompt
+/warn:4
+/define:TRACE;DEBUG;NETFRAMEWORK;NET48;NET20_OR_GREATER;NET30_OR_GREATER;NET35_OR_GREATER;NET40_OR_GREATER;NET45_OR_GREATER;NET451_OR_GREATER;NET452_OR_GREATER;NET46_OR_GREATER;NET461_OR_GREATER;NET462_OR_GREATER;NET47_OR_GREATER;NET471_OR_GREATER;NET472_OR_GREATER;NET48_OR_GREATER
+/highentropyva+
+/debug+
+/debug:portable
+/filealign:512
+/optimize-
+/out:obj/Debug/net48/StoneMatcher.rhp
+/subsystemversion:6.00
+/target:library
+/warnaserror-
+/utf8output
+/deterministic+
+/langversion:latest
+/warnaserror+:NU1605
+
+[sourceFiles]
+Commands/
+ SM_Find.cs
+ SM_ImportCsv.cs
+ SM_InspectGem.cs
+ SM_Inventory.cs
+ SM_MatchScans.cs
+ SM_Report.cs
+ SM_StonesPanel.cs
+ SM_SyncGems.cs
+ SM_Unassign.cs
+ SM_Validate.cs
+Core/
+ CsvLoader.cs
+ DepthPresets.cs
+ DocStore.cs
+ Inventory.cs
+ Matcher.cs
+ Models.cs
+ StoneMeasurer.cs
+obj/Debug/net48/
+ .NETFramework,Version=v4.8.AssemblyAttributes.cs
+ StoneMatcher.AssemblyInfo.cs
+Properties/AssemblyInfo.cs
+UI/StonePanel.cs
+StoneMatcherPlugin.cs
+
+[metadataReferences]
+<NETFXREF>/v4.8/
+ Facades/netstandard.dll
+ mscorlib.dll
+ System.Core.dll
+ System.Data.dll
+ System.dll
+ System.Drawing.dll
+ System.IO.Compression.FileSystem.dll
+ System.Numerics.dll
+ System.Runtime.Serialization.dll
+ System.Xml.dll
+ System.Xml.Linq.dll
+<NUGET>/rhinocommon/8.0.23304.9001/lib/net48/
+ Ed.Eto.dll
+ Eto.dll
+ Rhino.UI.dll
+ RhinoCommon.dll
+
+[analyzerReferences]
+
+[analyzerConfigFiles]
+obj/Debug/net48/StoneMatcher.GeneratedMSBuildEditorConfig.editorconfig
+
+[embeddedResources]
+Resources/StonePanel.ico
+
+[projectReferences]
+
+[capabilities]
+Pack

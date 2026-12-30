@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net7.0;net48</TargetFrameworks>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <TargetExt>.rhp</TargetExt>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>NU1701</NoWarn>
+    <Version>1.1.0</Version>
+    <Title>StoneMatcher</Title>
+    <Description>Match scanned stones to a CSV stone list and store the links in the .3dm</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="RhinoCommon" Version="8.0.23304.9001" ExcludeAssets="runtime" />
+    <!-- System.Drawing.Icon for the panel tab icon (Rhino supplies the runtime) -->
+    <PackageReference Include="System.Drawing.Common" Version="7.0.0" ExcludeAssets="runtime" Condition="'$(TargetFramework)' == 'net7.0'" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\StonePanel.ico" LogicalName="StoneMatcher.StonePanel.ico" />
+  </ItemGroup>
+</Project>

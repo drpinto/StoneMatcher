@@ -1,0 +1,15 @@
+C:\Users\10582\Desktop\StoneMatcher\bin\Release\net7.0\StoneMatcher.deps.json
+C:\Users\10582\Desktop\StoneMatcher\bin\Release\net7.0\StoneMatcher.runtimeconfig.json
+C:\Users\10582\Desktop\StoneMatcher\bin\Release\net7.0\StoneMatcher.rhp
+C:\Users\10582\Desktop\StoneMatcher\bin\Release\net7.0\StoneMatcher.pdb
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.csproj.AssemblyReference.cache
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.AssemblyInfoInputs.cache
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.AssemblyInfo.cs
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.csproj.CoreCompileInputs.cache
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.rhp
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\refint\StoneMatcher.rhp
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.pdb
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMatcher.genruntimeconfig.cache
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\ref\StoneMatcher.rhp
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net7.0\StoneMat.929071BE.Up2Date

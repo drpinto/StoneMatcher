@@ -1,0 +1,7 @@
+ID,Shape,Length,Width,Depth,Qty
+C-101,Round,6.50,,4.02,1
+C-102,Oval,8.00,6.00,,1
+M-201,Round,1.50,,,12
+M-202,Round,1.55,,,6
+M-203,Pear,6.00,4.00,2.45,2
+M-204,Emerald,7.00,5.00,,1

@@ -1,0 +1,9 @@
+C:\Users\10582\Desktop\StoneMatcher\bin\Release\net48\StoneMatcher.rhp
+C:\Users\10582\Desktop\StoneMatcher\bin\Release\net48\StoneMatcher.pdb
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net48\StoneMatcher.csproj.AssemblyReference.cache
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net48\StoneMatcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net48\StoneMatcher.AssemblyInfoInputs.cache
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net48\StoneMatcher.AssemblyInfo.cs
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net48\StoneMatcher.csproj.CoreCompileInputs.cache
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net48\StoneMatcher.rhp
+C:\Users\10582\Desktop\StoneMatcher\obj\Release\net48\StoneMatcher.pdb
